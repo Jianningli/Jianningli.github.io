@@ -166,7 +166,7 @@ function showTyping() {
   const wrap = document.createElement('div');
   wrap.className = 'message bot-message';
   wrap.id = 'typing-indicator';
-  wrap.innerHTML = '<div class="msg-avatar">JL</div><div class="msg-bubble"><em style="opacity:0.5">Typing\u2026</em></div>';
+  wrap.innerHTML = '<div class="msg-avatar">JL</div><div class="msg-bubble typing-bubble" aria-label="Assistant is typing"><span></span><span></span><span></span></div>';
   win.appendChild(wrap);
   win.scrollTop = win.scrollHeight;
 }
@@ -247,6 +247,8 @@ async function doSend(text) {
 
   const btn   = document.getElementById('sendBtn');
   const input = document.getElementById('chatInput');
+  const suggestions = document.getElementById('chatSuggestions');
+  if (suggestions) suggestions.style.display = 'none';
   if (input) input.value = '';
   if (btn)   btn.disabled = true;
 
@@ -271,7 +273,7 @@ async function doSend(text) {
 window.sendMessage    = function ()    { doSend(document.getElementById('chatInput')?.value); };
 window.sendSuggestion = function (btn) { doSend(btn?.textContent?.trim()); };
 
-// ── Enter key ─────────────────────────────────────────────────────────────
+// ── Enter key & Floating Widget Controls ──────────────────────────────────
 var chatInput = document.getElementById('chatInput');
 if (chatInput) {
   chatInput.addEventListener('keydown', function (e) {
@@ -281,3 +283,60 @@ if (chatInput) {
 } else {
   console.error('[chat.js] #chatInput not found.');
 }
+
+(function initChatWidget() {
+  const launcher = document.getElementById('chatLauncher');
+  const widget = document.getElementById('chatWidget');
+  const closeBtn = document.getElementById('chatCloseBtn');
+  const resetBtn = document.getElementById('chatResetBtn');
+  const infoBtn = document.getElementById('chatInfoBtn');
+  const infoTooltip = document.getElementById('chatInfoTooltip');
+  const tooltipClose = document.getElementById('chatTooltipClose');
+
+  if (!launcher || !widget) return;
+
+  function setChatOpen(open) {
+    widget.classList.toggle('is-open', open);
+    launcher.classList.toggle('is-open', open);
+    launcher.setAttribute('aria-expanded', open ? 'true' : 'false');
+    widget.setAttribute('aria-hidden', open ? 'false' : 'true');
+    if (open && chatInput) {
+      setTimeout(() => chatInput.focus(), 180);
+    } else if (!open && infoTooltip) {
+      infoTooltip.classList.remove('tooltip--open');
+    }
+  }
+
+  launcher.addEventListener('click', () => setChatOpen(true));
+  if (closeBtn) closeBtn.addEventListener('click', () => setChatOpen(false));
+
+  if (infoBtn && infoTooltip) {
+    infoBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      infoTooltip.classList.toggle('tooltip--open');
+    });
+  }
+  if (tooltipClose && infoTooltip) {
+    tooltipClose.addEventListener('click', () => infoTooltip.classList.remove('tooltip--open'));
+  }
+
+  if (resetBtn) {
+    const win = document.getElementById('chatWindow');
+    const initialChatHtml = win ? win.innerHTML : '';
+    resetBtn.addEventListener('click', () => {
+      conversationHistory = [];
+      if (win) {
+        win.innerHTML = initialChatHtml;
+        const suggestions = document.getElementById('chatSuggestions');
+        if (suggestions) suggestions.style.display = 'flex';
+      }
+      if (chatInput) chatInput.focus();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && widget.classList.contains('is-open')) {
+      setChatOpen(false);
+    }
+  });
+})();

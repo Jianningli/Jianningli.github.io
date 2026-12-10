@@ -4,17 +4,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jianning Li · Portfolio</title>
-  <meta name="description" content="Portfolio of Jianning Li — researcher at Zuse Institute Berlin and lecturer at FU Berlin & Charité, working on 3D medical image analysis, cranial implant design, and deep generative models." />
-  <link rel="icon" type="image/png" href="assets/thumbnail.png" />
+  <title>Dr. Jianning Li — Research Portfolio | 3D Medical Image Analysis &amp; Computational Anatomy</title>
+  <meta name="description" content="Research portfolio of Dr. Jianning Li (Zuse Institute Berlin, FU Berlin, Charité): 3D medical image analysis, geometric deep learning, computational anatomy, cranial implant reconstruction, surgical planning, and clinical AI." />
+  <link rel="canonical" href="https://jianningli.org/main.html" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Dr. Jianning Li — Research Portfolio | Medical Imaging AI" />
+  <meta property="og:description" content="Researcher at Zuse Institute Berlin and Lecturer at FU Berlin &amp; Charité. Publications, projects, datasets (MedShapeNet, MUG500+), and open-source software in 3D medical imaging AI." />
+  <meta property="og:url" content="https://jianningli.org/main.html" />
+  <meta property="og:image" content="https://jianningli.org/assets/photo.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dr. Jianning Li — Research Portfolio | Medical Imaging AI" />
+  <meta name="twitter:description" content="3D medical image analysis, geometric deep learning, computational anatomy, surgical planning, and clinical decision support." />
+  <meta name="twitter:image" content="https://jianningli.org/assets/photo.jpeg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="css/main.css?v=1.1" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://d3js.org/d3.v7.min.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="90e2f882-7588-48c2-8295-d8d14c90cfd9"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jianningli.org/" },
+          { "@type": "ListItem", "position": 2, "name": "Research Portfolio", "item": "https://jianningli.org/main.html" }
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://jianningli.org/main.html#profilepage",
+        "url": "https://jianningli.org/main.html",
+        "name": "Dr. Jianning Li — Research Portfolio",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://jianningli.org/#person",
+          "name": "Jianning Li",
+          "honorificPrefix": "Dr.",
+          "url": "https://jianningli.org/",
+          "image": "https://jianningli.org/assets/photo.jpeg",
+          "jobTitle": "Medical Imaging AI Researcher & University Lecturer",
+          "affiliation": [
+            { "@type": "Organization", "name": "Zuse Institute Berlin (ZIB)", "url": "https://www.zib.de/" },
+            { "@type": "Organization", "name": "Freie Universität Berlin", "url": "https://www.fu-berlin.de/" },
+            { "@type": "Organization", "name": "Charité – Universitätsmedizin Berlin", "url": "https://www.charite.de/" }
+          ],
+          "knowsAbout": [
+            "Medical Imaging AI",
+            "3D Medical Image Analysis",
+            "Geometric Deep Learning",
+            "Computational Anatomy",
+            "3D Anatomical Reconstruction",
+            "Surgical Planning",
+            "Interpretable Clinical Decision Support"
+          ],
+          "sameAs": [
+            "https://scholar.google.com/citations?hl=en&user=qPPTM_AAAAAJ",
+            "https://github.com/Jianningli"
+          ]
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Uncertainty estimation and probabilistic skull shape reconstruction using Bayesian neural networks",
+        "datePublished": "2026-05",
+        "isPartOf": { "@type": "Periodical", "name": "Scientific Reports" },
+        "author": [
+          { "@type": "Person", "name": "Jianning Li" },
+          { "@type": "Person", "name": "Agniv Sengupta" },
+          { "@type": "Person", "name": "Stefan Zachow" }
+        ],
+        "url": "https://www.nature.com/articles/s41598-026-54679-7"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision",
+        "datePublished": "2025",
+        "isPartOf": { "@type": "Periodical", "name": "Biomedical Engineering / Biomedizinische Technik" },
+        "author": [{ "@type": "Person", "name": "Jianning Li" }],
+        "sameAs": "https://doi.org/10.1515/bmt-2024-0396",
+        "url": "https://www.degruyter.com/document/doi/10.1515/bmt-2024-0396/html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Towards clinical applicability and computational efficiency in automatic cranial implant design: An overview of the AutoImplant 2021 cranial implant design challenge",
+        "datePublished": "2023-08",
+        "isPartOf": { "@type": "Periodical", "name": "Medical Image Analysis" },
+        "author": [{ "@type": "Person", "name": "Jianning Li" }],
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1361841523001251"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "AutoImplant 2020 — First MICCAI Challenge on Automatic Cranial Implant Design",
+        "datePublished": "2021",
+        "isPartOf": { "@type": "Periodical", "name": "IEEE Transactions on Medical Imaging" },
+        "author": [{ "@type": "Person", "name": "Jianning Li" }],
+        "sameAs": "https://doi.org/10.1109/TMI.2021.3077047",
+        "url": "https://ieeexplore.ieee.org/document/9420655"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Automatic Skull Defect Restoration and Cranial Implant Generation for Cranioplasty",
+        "datePublished": "2021",
+        "isPartOf": { "@type": "Periodical", "name": "Medical Image Analysis" },
+        "author": [{ "@type": "Person", "name": "Jianning Li" }],
+        "sameAs": "https://doi.org/10.1016/j.media.2021.102171",
+        "url": "https://doi.org/10.1016/j.media.2021.102171"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -94,34 +197,35 @@
 
         <div class="overview-bio">
           <div class="section-label">01 / Overview</div>
-          <h2 class="section-title">Medical AI Researcher</h2>
+          <h1 class="section-title">Dr. Jianning Li — Medical Imaging AI &amp; Computational Anatomy</h1>
           <p class="overview-text">
-            My research focuses on computer vision, deep generative modeling, and geometric representation learning applied to medical image analysis and computer-assisted interventions. I develop computational frameworks for 3D anatomical shape reconstruction, statistical shape modeling, and interpretable clinical decision support, with primary applications in craniofacial, dental, and neurosurgical image analysis. My methodological work emphasizes computational efficiency, uncertainty estimation, and open-source benchmark development for clinical translation.
+            My research sits at the intersection of 3D medical image analysis, geometric deep learning, and computational anatomy. I develop computationally efficient frameworks for 3D anatomical shape reconstruction, statistical shape modeling, Bayesian uncertainty quantification, and interpretable clinical decision support—with direct translational applications in surgical planning, craniofacial &amp; dental interventions, and medical technology.
           </p>
 
           <div class="overview-pills">
-            <span class="pill">Medical Image Analysis</span>
-            <span class="pill">Computer Vision</span>
-            <span class="pill">Deep Generative Models</span>
-            <span class="pill">Interpretable AI</span>
-            <span class="pill">Disentangled Representation Learning</span>
+            <span class="pill">3D Medical Image Analysis</span>
+            <span class="pill">Geometric Deep Learning</span>
+            <span class="pill">Computational Anatomy</span>
+            <span class="pill">3D Anatomical Reconstruction</span>
+            <span class="pill">Surgical Planning</span>
+            <span class="pill">Interpretable Clinical AI</span>
           </div>
 
           <div class="overview-links">
             <a href="https://scholar.google.com/citations?hl=en&user=qPPTM_AAAAAJ&view_op=list_works&sortby=pubdate"
-              target="_blank" class="ext-link">
+              target="_blank" rel="noopener noreferrer" class="ext-link">
               <div class="ext-icon">
                 <img src="assets/scholar.svg" alt="Google Scholar" />
               </div>
               <div class="ext-info">
                 <span class="ext-label">Google Scholar</span>
-                <span class="ext-sub">Publications & Citations</span>
+                <span class="ext-sub">Publications &amp; Citations</span>
               </div>
               <svg class="ext-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                 <path d="M7 17L17 7M17 7H7M17 7v10" />
               </svg>
             </a>
-            <a href="https://github.com/Jianningli" target="_blank" class="ext-link">
+            <a href="https://github.com/Jianningli" target="_blank" rel="noopener noreferrer" class="ext-link">
               <div class="ext-icon">
                 <img src="assets/github.svg" alt="GitHub" />
               </div>
@@ -136,9 +240,8 @@
           </div>
 
           <div class="collab-box">
-            <span class="collab-pin">📌</span>
-            <p>Open to collaborations on papers &amp; grants, research discussions, and Bachelor/Master thesis
-              supervision.</p>
+            <span class="collab-pin" aria-hidden="true">📌</span>
+            <p>Open to academic research collaborations, MedTech &amp; healthcare AI R&amp;D partnerships, senior scientific advisory or leadership initiatives, and BSc/MSc thesis supervision.</p>
           </div>
         </div>
 
@@ -151,13 +254,50 @@
           <div class="model-container" id="threeContainer"></div>
 
           <div class="model-footer">
-            <a href="https://arxiv.org/pdf/2308.16139" target="_blank" class="model-btn">Paper</a>
-            <a href="https://medshapenet-ikim.streamlit.app/" target="_blank" class="model-btn">Demo</a>
-            <a href="https://github.com/Jianningli/medshapenet-feedback" target="_blank" class="model-btn">GitHub</a>
+            <a href="https://arxiv.org/pdf/2308.16139" target="_blank" rel="noopener noreferrer" class="model-btn">Paper</a>
+            <a href="https://medshapenet-ikim.streamlit.app/" target="_blank" rel="noopener noreferrer" class="model-btn">Demo</a>
+            <a href="https://github.com/Jianningli/medshapenet-feedback" target="_blank" rel="noopener noreferrer" class="model-btn">GitHub</a>
           </div>
 
         </div>
 
+      </div>
+
+      <div class="section-inner" style="margin-top: 3rem;">
+        <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1.25rem;">Core Research Themes</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-num">01</div>
+            <h3 class="project-title">3D Anatomical Reconstruction &amp; Surgical Planning</h3>
+            <p class="project-desc">Automated patient-specific cranial implant design, defect restoration, and volumetric shape completion from CT scans, bridging computational anatomy with cranioplasty and neurosurgical planning.</p>
+            <div class="project-tags"><span>AutoImplant</span><span>MedIA</span><span>IEEE TMI</span></div>
+            <a href="#projects" class="project-link">Explore Projects →</a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-num">02</div>
+            <h3 class="project-title">Geometric Deep Learning &amp; Sparse 3D Architectures</h3>
+            <p class="project-desc">High-resolution volumetric shape super-resolution, sparse convolutional neural networks, and large-scale 3D medical shape benchmarks (MedShapeNet) for computer vision in healthcare.</p>
+            <div class="project-tags"><span>Sparse CNN</span><span>MedShapeNet</span><span>CVPR</span></div>
+            <a href="#datasets" class="project-link">Explore Datasets →</a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-num">03</div>
+            <h3 class="project-title">Uncertainty Quantification &amp; Interpretable Clinical AI</h3>
+            <p class="project-desc">Bayesian neural networks for probabilistic 3D shape reconstruction and confidence mapping, alongside disentangled representation learning (β-VAE) for trustworthy clinical decision support.</p>
+            <div class="project-tags"><span>Bayesian DL</span><span>Scientific Reports</span><span>XAI</span></div>
+            <a href="assets/skull_uncertainty.html" target="_blank" rel="noopener noreferrer" class="project-link">View Research →</a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-num">04</div>
+            <h3 class="project-title">Computational Dental &amp; Craniofacial Imaging</h3>
+            <p class="project-desc">Micro-CT and CBCT morphological analysis of 3D root canal structures, endodontic treatment modeling, and privacy-preserving local AI assistants for clinical workflows.</p>
+            <div class="project-tags"><span>Micro-CT / CBCT</span><span>CED-IADR</span><span>Dentistry Journal</span></div>
+            <a href="#publications" class="project-link">View Publications →</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -170,13 +310,13 @@
         <div class="bio-grid">
           <div class="bio-text">
             <p>
-              Jianning Li is a Researcher at Zuse Institute Berlin and a Lecturer at Free University of Berlin and Charité – Universitätsmedizin Berlin. He earned his Ph.D. and M.S. in Computer Science (both with distinction) and his B.S. in Biomedical Engineering (with distinction).
+              Dr. Jianning Li is a Researcher at Zuse Institute Berlin (ZIB) and a Lecturer at Freie Universität Berlin and Charité – Universitätsmedizin Berlin. He earned his Ph.D. and M.S. in Computer Science (both with distinction) and his B.S. in Biomedical Engineering (with distinction). In Summer Semester 2027, he will co-lead an X-Student Research Group.
             </p>
             <p>
-              His research primary centers on 3D medical shape reconstruction, deep generative modeling, Bayesian neural networks for uncertainty quantification, and sparse convolutional architectures. He has led international benchmark challenges in cranial implant design (AutoImplant @ MICCAI) and co-organized workshops on medical shape analysis (ShapeMI, MAD).
+              His research centers on 3D medical shape reconstruction, geometric deep learning, Bayesian neural networks for uncertainty quantification, and sparse convolutional architectures for clinical translation. He initiated and led the international AutoImplant challenges at MICCAI (2020, 2021), co-created the large-scale MedShapeNet 3D medical shape benchmark, and co-organized MICCAI workshops on medical shape analysis (ShapeMI 2023, MAD 2022).
             </p>
             <p>
-              In addition to computational research, he actively contributes to academic service as a peer reviewer for journals and conferences including Medical Image Analysis (MedIA), IEEE Transactions on Medical Imaging (TMI), and MICCAI, while supervising student research projects bridging computer science and clinical medicine.
+              He serves as a peer reviewer for leading journals and conferences including <em>Medical Image Analysis</em> (MedIA), <em>IEEE Transactions on Medical Imaging</em> (TMI), and MICCAI, while supervising interdisciplinary BSc/MSc research bridging computer science, MedTech, and clinical medicine.
             </p>
           </div>
 
@@ -308,9 +448,9 @@
             <div class="project-num">04</div>
             <h3 class="project-title">Coarse-to-Fine Shape Completion</h3>
             <p class="project-desc">A coarse-to-fine (C2F) framework for high-resolution skull shape completion,
-              enabling detailed implant design from CT scans.</p>
-            <div class="project-tags"><span>C2F</span><span>High-resolution</span><span>Implant Design</span></div>
-            <a href="http://jianningli.me/assets/C2F" target="_blank" class="project-link">View Project →</a>
+              enabling detailed patient-specific cranial implant design from CT scans.</p>
+            <div class="project-tags"><span>C2F</span><span>Published</span><span>Implant Design</span></div>
+            <a href="assets/C2F.html" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
           </div>
 
           <div class="project-card">
@@ -625,8 +765,8 @@
 
           <div class="pub-cta">
             <a href="https://scholar.google.com/citations?hl=en&user=qPPTM_AAAAAJ&view_op=list_works&sortby=pubdate"
-              target="_blank" class="scholar-btn">
-              <img src="assets/scholar.svg" alt="" />
+              target="_blank" rel="noopener noreferrer" class="scholar-btn">
+              <img src="assets/scholar.svg" alt="" aria-hidden="true" />
               View all publications on Google Scholar
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                 <path d="M7 17L17 7M17 7H7M17 7v10" />
@@ -1045,6 +1185,8 @@
     </div>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
   <script src="js/main.js"></script>
   <script src="js/three-model.js"></script>
   <script src="js/network.js"></script>
