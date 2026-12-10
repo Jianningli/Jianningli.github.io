@@ -16,7 +16,15 @@
 <meta name="twitter:description" content="3D medical image analysis, geometric deep learning, anatomical shape reconstruction, surgical planning, and interpretable clinical decision support." />
 <meta name="twitter:image" content="https://jianningli.org/assets/photo.jpeg" />
 <link rel="icon" type="image/png" href="assets/favicon.png" />
-<link rel="stylesheet" href="css/landing.css?v=1.1" />
+<link rel="stylesheet" href="css/landing.css?v=1.2" />
+<script>
+  try {
+    if (!sessionStorage.getItem('jl_intro_played') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('play-intro');
+      sessionStorage.setItem('jl_intro_played', '1');
+    }
+  } catch (e) {}
+</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
@@ -119,7 +127,7 @@
         <p class="pre-name">Medical Imaging AI &amp; Computational Anatomy &amp; Machine Learning</p>
         <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1rem; flex-wrap: wrap;">
           <h1 class="name" style="margin-bottom: 0;">Jianning <em>Li</em></h1>
-          <div class="quick-links" style="animation: fadeUp 0.8s ease forwards 0.4s; opacity: 0; margin-top: 5px;">
+          <div class="quick-links" style="margin-top: 5px;">
             <a href="https://scholar.google.com/citations?hl=en&user=qPPTM_AAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener noreferrer" class="ql" title="Google Scholar">
               <img src="assets/scholar.svg" alt="Google Scholar" />
             </a>
