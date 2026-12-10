@@ -87,21 +87,23 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 2rem;
+  gap: 1.75rem;
   width: 100%;
-  max-width: 1180px;
+  max-width: 1120px;
 }
 
 /* Left Illustrated Portrait Aside */
 .hero-portrait-aside {
-  flex: 0 0 230px;
+  flex: 0 0 190px;
+  width: 190px;
+  max-width: 190px;
+  height: 256px;
   margin: 0;
-  border-radius: 24px;
+  border-radius: 20px;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.85);
   border: 1px solid rgba(226, 232, 240, 0.9);
   box-shadow: 0 20px 50px -15px rgba(15, 23, 42, 0.1), 0 4px 16px rgba(2, 132, 199, 0.05);
-  aspect-ratio: 3 / 4;
 }
 
 .hero-portrait-img {
@@ -1143,14 +1145,16 @@ body {
 }
 
 /* ---- RESPONSIVE ---- */
-@media (max-width: 1080px) {
+@media (max-width: 768px) {
   .landing-stage {
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 1.25rem;
   }
   .hero-portrait-aside {
     flex: none;
-    width: 180px;
+    width: 140px;
+    max-width: 140px;
+    height: 185px;
   }
 }
 
